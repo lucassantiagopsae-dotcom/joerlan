@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contador de Aluno | DeLuna"
+  short_description: "NFS-e do MEI para entregas da DeLuna"
+  default_prompt: "Use $contador-de-aluno-deluna para preparar a NFS-e da DeLuna com o demonstrativo desta quinzena e deixar na revisão."
